@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inspect-eval-compare"
+version = "0.1.0"
+description = "Compare sample-level outcomes in two Inspect AI evaluation logs"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["inspect-ai>=0.3.294,<0.4"]
+
+[project.scripts]
+inspect-eval-compare = "inspect_eval_compare.cli:main"
